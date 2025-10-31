@@ -1,0 +1,54 @@
+[
+    {
+        "identifier": {
+            "id": "laurenttreguier.vscode-simple-icons",
+            "uuid": "23d65a8c-fcd4-4897-86da-7fe55088e2c6"
+        },
+        "version": "1.16.0",
+        "location": {
+            "$mid": 1,
+            "path": "~.vscode-oss/extensions/laurenttreguier.vscode-simple-icons-1.16.0-universal",
+            "scheme": "file"
+        },
+        "relativeLocation": "laurenttreguier.vscode-simple-icons-1.16.0-universal",
+        "metadata": {
+            "installedTimestamp": 1761928482507,
+            "pinned": true,
+            "source": "gallery",
+            "id": "23d65a8c-fcd4-4897-86da-7fe55088e2c6",
+            "publisherId": "08f24380-f487-49dd-ba4a-ea7bc7bda282",
+            "publisherDisplayName": "LaurentTreguier",
+            "targetPlatform": "universal",
+            "updated": false,
+            "private": false,
+            "isPreReleaseVersion": false,
+            "hasPreReleaseVersion": false
+        }
+    },
+    {
+        "identifier": {
+            "id": "pkief.material-product-icons"
+        },
+        "version": "1.7.1",
+        "location": {
+            "$mid": 1,
+            "fsPath": "~.vscode-oss/extensions/pkief.material-product-icons-1.7.1-universal",
+            "path": "~.vscode-oss/extensions/pkief.material-product-icons-1.7.1-universal",
+            "scheme": "file"
+        },
+        "relativeLocation": "pkief.material-product-icons-1.7.1-universal",
+        "metadata": {
+            "installedTimestamp": 1761928504959,
+            "pinned": true,
+            "source": "gallery",
+            "id": "f797dacd-4e80-4f33-8b63-d665c0956013",
+            "publisherId": "f9e5bc2f-fea1-4075-917f-d83e01e69f56",
+            "publisherDisplayName": "PKief",
+            "targetPlatform": "universal",
+            "updated": false,
+            "private": false,
+            "isPreReleaseVersion": false,
+            "hasPreReleaseVersion": false
+        }
+    }
+]
