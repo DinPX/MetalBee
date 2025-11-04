@@ -526,7 +526,7 @@
 		]
 	},
 
-	"terminal.integrated.fontFamily": "'MesloLGM NF', 'Droid Sans Mono', 'monospace'",
+	"terminal.integrated.fontFamily": "'MesloLGM Nerd Font', 'Droid Sans Mono', 'monospace'",
 	"terminal.integrated.fontSize": 12,
 	"terminal.integrated.fontLigatures.enabled": true,
 	"terminal.integrated.cursorBlinking": true,
@@ -535,7 +535,7 @@
 
 	"markdown.preview.fontSize": 10,
 
-    "window.zoomLevel":  3,
+    "window.zoomLevel":  2,
     "window.zoomPerWindow": true,
 
 	"git.enableSmartCommit": true,
